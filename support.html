@@ -5,20 +5,20 @@
   <meta http-equiv="Content-Language" content="en" />
   <meta name="google" content="notranslate" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>StepLock — Support &amp; Help Center</title>
+  <title>Support &amp; Documentation — StepLock</title>
+  <meta name="description" content="Official setup guide, troubleshooting, and customer support for StepLock on iOS and Android." />
   <link rel="icon" type="image/png" href="app-icon.png" />
   <link rel="stylesheet" href="styles.css" />
-  <script src="i18n.js" defer></script>
 </head>
 <body class="notranslate">
-  <header class="navbar">
-    <div class="nav-inner">
+  <header class="topbar">
+    <div class="topbar-inner">
       <a class="brand" href="index.html">
         <img src="app-icon.png" alt="StepLock Icon" />
         <span>StepLock</span>
       </a>
       <nav class="nav-links">
-        <a href="index.html">Features</a>
+        <a href="index.html">Overview</a>
         <a class="active" href="support.html">Support &amp; FAQ</a>
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="terms-of-use.html">Terms (EULA)</a>
@@ -26,50 +26,97 @@
     </div>
   </header>
 
-  <main class="legal-container">
-    <div class="pill">CUSTOMER SUPPORT &amp; SETUP GUIDE</div>
-    <h1>StepLock Help Center</h1>
-    <p>Need assistance setting up OS shields, restoring purchases, or pairing Friend Lock? Find instant answers below or email our support team directly.</p>
+  <main class="container">
+    <article class="doc-shell">
+      <span class="pill emerald">Support &amp; Documentation</span>
+      <h1>Support &amp; Frequently Asked Questions</h1>
+      <p>Need assistance configuring OS app shields, calibrating physical anchors, pairing Friend Lock, or managing your StepLock Pro subscription? Find step-by-step instructions below or reach us directly.</p>
 
-    <h2>Direct Contact</h2>
-    <p>Email: <a href="mailto:phamngoch474@gmail.com"><strong>phamngoch474@gmail.com</strong></a> (Typical response time: within 24 hours).</p>
+      <div class="callout">
+        <div>
+          <strong>Direct Customer Support</strong>
+          <p>Email us anytime at <a href="mailto:phamngoch474@gmail.com"><strong>phamngoch474@gmail.com</strong></a> — we respond within 24 business hours.</p>
+        </div>
+        <a class="btn primary" href="mailto:phamngoch474@gmail.com?subject=StepLock%20Support%20Request">Email Support</a>
+      </div>
 
-    <h2>Frequently Asked Questions</h2>
+      <h2>Quick Platform Setup Guides</h2>
+      <div class="grid-2">
+        <div class="setup-box">
+          <span class="card-badge">iPhone &amp; iPad (iOS 17+)</span>
+          <h3>Setting Up Apple Screen Time Shield</h3>
+          <ol>
+            <li>Open StepLock and navigate to the <strong>Shields</strong> tab.</li>
+            <li>Tap <strong>Authorize Screen Time</strong> and approve Apple's individual <code>FamilyControls</code> prompt via Face ID / Passcode.</li>
+            <li>Tap <strong>Configure Protected Apps</strong> to select social apps or categories (e.g., TikTok, Instagram, Games).</li>
+            <li>Enable <strong>Live Activities</strong> in iOS Settings so your countdown runs live inside the Dynamic Island.</li>
+          </ol>
+        </div>
 
-    <div class="faq-item">
-      <h3>1. How do I enable App Blocking on iPhone (iOS)?</h3>
-      <p>Open StepLock &rarr; go to the <strong>Shields</strong> tab &rarr; tap <strong>Authorize Screen Time</strong> to grant individual FamilyControls permission, then select the apps or categories you want StepLock to shield.</p>
-    </div>
+        <div class="setup-box">
+          <span class="card-badge violet">Android 8.0+ (Samsung, Pixel, Xiaomi)</span>
+          <h3>Keeping Android Shield &amp; Re-Lock Active</h3>
+          <ol>
+            <li>On the Cockpit tab, tap <strong>Arm</strong>, review the Prominent Disclosure, and toggle on <strong>StepLock Accessibility Shield</strong>.</li>
+            <li>Grant <strong>Physical Activity</strong> permission so hardware step counting works accurately in the background.</li>
+            <li>On Samsung One UI, Xiaomi MIUI, or Oppo ColorOS, open <em>App Info &rarr; Battery</em> and select <strong>Unrestricted</strong> so the OS never suspends your <code>00:00</code> auto re-lock timer.</li>
+          </ol>
+        </div>
+      </div>
 
-    <div class="faq-item">
-      <h3>2. How do I keep the Android Shield active in the background?</h3>
-      <p>Open StepLock &rarr; tap <strong>Arm</strong> to review the Prominent Disclosure and enable <strong>StepLock Accessibility Shield</strong> in Android Settings. On Samsung, Xiaomi, or Oppo phones, set StepLock battery usage to <strong>Unrestricted</strong> so the OS does not pause background auto re-locking.</p>
-    </div>
+      <h2>Features &amp; Troubleshooting FAQ</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>What is the difference between Time Bank Mode and Hardcore Spot Gate?</summary>
+          <p>In <strong>Time Bank Mode</strong>, steps, squats, push-ups, barcode scans, and flashcards deposit earned minutes into your balance anytime during the day, which you can spend in 5m, 10m, or 15m blocks. In <strong>Hardcore Spot Gate</strong> (StepLock Pro), banked minutes are frozen at the gate—every single attempt to open a blocked app requires completing a fresh challenge on the spot.</p>
+        </details>
 
-    <div class="faq-item">
-      <h3>3. How does the Bathroom / Fridge Barcode Anchor work?</h3>
-      <p>Open the <strong>QR / Barcode Anchor</strong> gate &rarr; scan any household barcode (such as your toothpaste tube in the bathroom) or print the built-in StepLock QR card. Once bound, scanning that physical item awards +10 minutes and unlocks Strict Morning/Bedtime Shields.</p>
-    </div>
+        <details class="faq-item">
+          <summary>How do I set up the Bathroom / Fridge Barcode or QR Anchor?</summary>
+          <p>Open the <strong>QR / Barcode Anchor</strong> challenge and tap <strong>Register Household Barcode</strong> to scan any everyday item away from your bed (such as a toothpaste tube in your bathroom or a coffee tin in the kitchen), or tap <strong>Printable StepLock QR</strong> to save and print a dedicated card. Scanning your registered anchor grants +10 minutes and immediately unlocks Strict Morning/Bedtime Shields.</p>
+        </details>
 
-    <div class="faq-item">
-      <h3>4. How does Offline Friend Lock work?</h3>
-      <p>In <strong>Shields / Vault</strong>, enable <strong>Friend Lock</strong> and share your 6-character Partner Key with a trusted friend who also has StepLock installed. If you try to disable Strict Mode early, their phone can generate a rotating 6-digit emergency unlock code—100% offline with no accounts required.</p>
-    </div>
+        <details class="faq-item">
+          <summary>How does Offline Friend Lock (Accountability Partner) work without an account?</summary>
+          <p>Enable <strong>Friend Lock</strong> inside the <em>Shields / Vault</em> tab to view your 6-character Partner Key. Share that key once with a friend or partner who also has StepLock installed. When Strict Mode is active, disabling your shield early requires a time-based 6-digit verification code (<code>HMAC-SHA256</code> rotating every 10 minutes) generated offline on your partner's phone under <em>Generate Code for a Friend</em>.</p>
+        </details>
 
-    <div class="faq-item">
-      <h3>5. How do I restore StepLock Pro or cancel a subscription?</h3>
-      <p>To restore purchases on a new phone, open StepLock &rarr; <strong>Insights / Vault</strong> &rarr; tap <strong>Restore Purchases</strong>. To manage or cancel an active trial or subscription, open <strong>iOS Settings &gt; Apple Account &gt; Subscriptions</strong> or <strong>Google Play Store &gt; Payments &amp; subscriptions</strong> at least 24 hours before renewal.</p>
-    </div>
+        <details class="faq-item">
+          <summary>How do Squat AI Camera and Push-Up Sensor protect my privacy?</summary>
+          <p>Squat tracking uses on-device neural pose landmarks (Apple Vision <code>VNDetectHumanBodyPoseRequest</code> on iOS and Google ML Kit Pose on Android) strictly in volatile memory—zero images or videos are ever saved to disk or transmitted over the internet. Push-Up counting uses your device's proximity sensor and touch cooldown pad completely offline.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>My step count is not updating—how do I fix it?</summary>
+          <p>Verify that Motion &amp; Fitness (iOS: <em>Settings &gt; Privacy &amp; Security &gt; Motion &amp; Fitness</em>) or Physical Activity (Android: <em>App Info &gt; Permissions &gt; Physical activity</em>) is enabled for StepLock. Hardware pedometers batch updates every few seconds while walking continuously.</p>
+        </details>
+      </div>
+
+      <h2>Billing, Free Trials &amp; Subscriptions</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How do I restore my StepLock Pro purchase on a new device?</summary>
+          <p>Ensure you are signed into the same Apple ID or Google Play account used for the original purchase, open StepLock, go to the <strong>Insights / Vault</strong> tab, and tap <strong>Restore Purchases</strong>.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How do I manage or cancel an active subscription or 7-day free trial?</summary>
+          <p>All billing is handled directly by Apple or Google. To cancel auto-renewal without being charged, turn off renewal at least 24 hours before the current period ends via <strong>iOS Settings &gt; Apple Account &gt; Subscriptions</strong> or <strong>Google Play Store &gt; Payments &amp; subscriptions</strong>. Uninstalling the app does not automatically cancel a store subscription.</p>
+        </details>
+      </div>
+    </article>
   </main>
 
-  <footer>
-    <div class="footer-links">
-      <a href="index.html">Home</a>
-      <a href="support.html">Support</a>
-      <a href="privacy-policy.html">Privacy Policy</a>
-      <a href="terms-of-use.html">Terms of Use (EULA)</a>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Pokepix Studio &bull; StepLock: Physical Screen-Time Shield.</div>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="support.html">Support &amp; FAQ</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-use.html">Terms of Use (EULA)</a>
+      </div>
     </div>
-    <p>&copy; 2026 StepLock. All rights reserved.</p>
   </footer>
 </body>
 </html>
