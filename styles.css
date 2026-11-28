@@ -93,6 +93,25 @@ a:hover {
   color: var(--emerald);
 }
 
+.lang-select {
+  appearance: none;
+  -webkit-appearance: none;
+  background: var(--card-elevated);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  outline: none;
+}
+
+.lang-select:hover,
+.lang-select:focus {
+  border-color: var(--emerald);
+}
+
 .container {
   max-width: 1120px;
   margin: 0 auto;

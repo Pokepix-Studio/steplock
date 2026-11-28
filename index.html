@@ -1,14 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" translate="no">
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Language" content="en" />
+  <meta name="google" content="notranslate" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>StepLock — Walk, Squat &amp; Study to Unlock Social Apps</title>
   <meta name="description" content="Stop doomscrolling with physical friction. Trade real steps, AI camera squats, push-ups, bathroom barcode scans, and flashcards for intentional screen time." />
   <link rel="icon" type="image/png" href="app-icon.png" />
   <link rel="stylesheet" href="styles.css" />
+  <script src="i18n.js" defer></script>
 </head>
-<body>
+<body class="notranslate">
   <header class="navbar">
     <div class="nav-inner">
       <a class="brand" href="index.html">
@@ -16,22 +19,29 @@
         <span>StepLock</span>
       </a>
       <nav class="nav-links">
-        <a class="active" href="index.html">Features</a>
-        <a href="support.html">Support &amp; FAQ</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms-of-use.html">Terms (EULA)</a>
+        <a class="active" href="index.html" data-i18n="nav_features">Features</a>
+        <a href="support.html" data-i18n="nav_support">Support &amp; FAQ</a>
+        <a href="privacy-policy.html" data-i18n="nav_privacy">Privacy Policy</a>
+        <a href="terms-of-use.html" data-i18n="nav_terms">Terms (EULA)</a>
+        <select id="lang-select" class="lang-select" aria-label="Language">
+          <option value="en" selected>🇺🇸 English</option>
+          <option value="vi">🇻🇳 Tiếng Việt</option>
+          <option value="ja">🇯🇵 日本語</option>
+          <option value="de">🇩🇪 Deutsch</option>
+          <option value="es">🇪🇸 Español</option>
+        </select>
       </nav>
     </div>
   </header>
 
   <main class="container">
     <section class="hero">
-      <div class="pill">⚡ Physical Dopamine Shield • iOS &amp; Android</div>
-      <h1>Stop Doomscrolling With Physical Friction.</h1>
-      <p>Passive timers fail because tapping "Ignore for 15 Minutes" takes zero effort. StepLock shields distracting apps until you walk, squat, push-up, scan your bathroom barcode, or master flashcards.</p>
+      <div class="pill" data-i18n="hero_pill">⚡ Physical Dopamine Shield • iOS &amp; Android</div>
+      <h1 data-i18n="hero_title">Stop Doomscrolling With Physical Friction.</h1>
+      <p data-i18n="hero_sub">Passive timers fail because tapping "Ignore for 15 Minutes" takes zero effort. StepLock shields distracting apps until you walk, squat, push-up, scan your bathroom barcode, or master flashcards.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="#gates">Explore 6 Kinetic Gates</a>
-        <a class="btn btn-secondary" href="support.html">Setup &amp; Support Center</a>
+        <a class="btn btn-primary" href="#gates" data-i18n="cta_primary">Explore 6 Kinetic Gates</a>
+        <a class="btn btn-secondary" href="support.html" data-i18n="cta_secondary">Setup &amp; Support Center</a>
       </div>
     </section>
 
@@ -48,8 +58,8 @@
     </section>
 
     <section id="gates">
-      <h2 class="section-title">6 Real-World Unlock Gates</h2>
-      <p class="section-sub">Earn minutes into your Time Bank—or enable Hardcore Spot Gate to require a fresh physical challenge every time you tap a blocked app.</p>
+      <h2 class="section-title" data-i18n="sec_title">6 Real-World Unlock Gates</h2>
+      <p class="section-sub" data-i18n="sec_sub">Earn minutes into your Time Bank—or enable Hardcore Spot Gate to require a fresh physical challenge every time you tap a blocked app.</p>
 
       <div class="bento-grid">
         <div class="bento-card">
