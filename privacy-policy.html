@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StepLock — Privacy Policy</title>
+  <link rel="icon" type="image/png" href="app-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <img src="app-icon.png" alt="StepLock Icon" />
+        <span>StepLock</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Features</a>
+        <a href="support.html">Support &amp; FAQ</a>
+        <a class="active" href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-use.html">Terms (EULA)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="legal-container">
+    <div class="pill">100% ON-DEVICE PRIVACY • ZERO DATA COLLECTED</div>
+    <h1>StepLock Privacy Policy</h1>
+    <p><strong>Effective Date:</strong> November 28, 2026</p>
+    <p>StepLock ("we", "our", or "the App") is engineered with a strict local-first architecture. <strong>We do not collect, transmit, store, sell, or share any personal data on external servers.</strong></p>
+
+    <h2>1. Zero Personal Data Collection</h2>
+    <p>StepLock requires no user account, email login, or cloud registration. All screen-time rules, Time Bank balances, XP ranks, custom study flashcards, streaks, and preferences are stored exclusively locally on your device (via Apple App Group storage on iOS and local SharedPreferences on Android).</p>
+
+    <h2>2. Apple Screen Time API (iOS FamilyControls)</h2>
+    <p>On iOS, StepLock uses Apple's official <strong>FamilyControls</strong>, <strong>ManagedSettings</strong>, and <strong>DeviceActivity</strong> frameworks in <code>.individual</code> mode solely so you can select distracting apps to shield and automatically re-lock them when your earned timer reaches 00:00. Apple provides opaque application tokens that never leave your device.</p>
+
+    <h2>3. Android AccessibilityService Disclosure</h2>
+    <p>On Android, StepLock optionally uses the <strong>Android AccessibilityService API</strong> strictly to detect when a foreground package you explicitly added to your Blocked Apps list is opened, allowing StepLock to present your physical or study unlock gate. StepLock configures <code>canRetrieveWindowContent="false"</code> and <strong>never reads, logs, captures, or transmits screen text, keystrokes, passwords, messages, or personal content</strong>.</p>
+
+    <h2>4. Camera, Motion &amp; Proximity Sensors</h2>
+    <ul>
+      <li><strong>Step &amp; Proximity Sensors:</strong> Step counts (CoreMotion / Android Step Counter) and push-up proximity checks are evaluated locally in real time solely to credit your Time Bank.</li>
+      <li><strong>Camera (Squat AI Pose &amp; Barcode Anchor):</strong> Camera frames used for Squat Pose estimation (Apple Vision / Google ML Kit) and household Barcode/QR scanning are processed transiently in device memory and are <strong>never recorded, saved as photos/videos, or uploaded anywhere</strong>.</li>
+    </ul>
+
+    <h2>5. Payments &amp; Subscriptions</h2>
+    <p>All StepLock Pro subscriptions and lifetime purchases are processed directly and securely by <strong>Apple (App Store / StoreKit)</strong> or <strong>Google (Google Play Billing)</strong>. StepLock never accesses or stores your credit card or payment details.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>StepLock does not collect personal information from anyone, including children under the age of 13.</p>
+
+    <h2>7. Contact Us</h2>
+    <p>If you have questions regarding this Privacy Policy, please contact us at: <a href="mailto:phamngoch474@gmail.com"><strong>phamngoch474@gmail.com</strong></a></p>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="support.html">Support</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-of-use.html">Terms of Use (EULA)</a>
+    </div>
+    <p>&copy; 2026 StepLock. All rights reserved.</p>
+  </footer>
+</body>
+</html>
